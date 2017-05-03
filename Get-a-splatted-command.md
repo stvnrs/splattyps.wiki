@@ -1,9 +1,3 @@
----
-external help file: SplattyPS-help.xml
-online version: https://github.com/stvnrs/splattyps/wiki/Get-a-splatted-command
-schema: 2.0.0
----
-
 # Get-SplattedCommand
 
 ## SYNOPSIS
