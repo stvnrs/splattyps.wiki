@@ -1,4 +1,6 @@
 
+# Get-SplattedCommand
+
 ## SYNOPSIS
 
 Generate a splatted command invocation for the specified command.
